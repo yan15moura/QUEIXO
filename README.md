@@ -35,3 +35,21 @@ python -m PyInstaller QUEIXO.spec
 ```
 
 O executável será gerado em `dist/QUEIXO.exe`. Veja a [origem e os avisos dos componentes incluídos](TERCEIROS.md).
+
+
+## Capturas do QUEIXO
+
+**Rodada aprovada**
+
+<img width="1202" height="932" alt="QUEIXO com catálogo de questões, rodada aprovada e tempos por teste" src="https://github.com/user-attachments/assets/5acf3cc6-a035-4d01-afe3-319891267eea" />
+
+
+**Saída incorreta**
+
+<img width="1202" height="932" alt="QUEIXO sinalizando saída incorreta na linha 1" src="https://github.com/user-attachments/assets/982a4c73-8495-4ab0-b32c-ed8c50f2f381" />
+
+
+**Comparação linha por linha**
+
+<img width="1142" height="612" alt="Comparação numerada da entrada, da saída do programa e da saída esperada, com divergências em vermelho" src="https://github.com/user-attachments/assets/b5da2d96-f135-4c48-bb1c-6d0509d3f8ff" />
+
